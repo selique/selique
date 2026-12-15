@@ -9,7 +9,7 @@
 
 ### FullStack JavaScript/TypeScript Developer, Specialized in Frontend, Design Systems, and Serverless
 
-- 🏡 **Tech Lead & Senior Front-end at [Cali.li](https://www.linkedin.com/company/cali-li)**  
+- 🏡 **Senior Full-Stack Developer & Tech Lead**  
   - Book a meeting with me: [https://cal.com/selique/reuniao](https://cal.com/selique/reuniao)
 - 🏗 **Founder of [Selique.Tech](https://www.linkedin.com/company/selique-tech)**
 - 🌱 **Currently Learning:** Universal Design Systems, Micro-Front-Ends, TRPC, GRPC, GoLang, React Server-Side Components
@@ -17,6 +17,16 @@
 - 💬 **Ask me about:** React, React Native, TypeScript, Node.js, Supabase, PWAs, Micro-Front-Ends, Design Systems, Cloud SRE
 - 📫 **Reach me at:** moiseslopesferreira@outlook.com
 - ⚡ **Fun fact:** Chai over Coffee
+
+## 🚀 What I'm Building Now
+
+| Project | What it is | Main stack |
+| --- | --- | --- |
+| 🧠 **[Mental Planner](https://www.mentalplanner.com.br)** | SaaS for psychologists and psychiatrists: scheduling, clinical records, billing, video sessions and a patient portal. In production. | React, Vite, NestJS (Fastify), Better Auth, Prisma, PostgreSQL, LiveKit, Asaas, Vercel, Railway |
+| 🎓 **[Dream Best](https://dreambest.vercel.app)** | Graduation message book: family and friends send messages through a link or QR code, the messages show up live on the party's big screen with human moderation, and later become a keepsake book. Built with a team. | React, Vite, Tailwind, NestJS (Fastify), Prisma, PostgreSQL, Playwright, Railway, Vercel |
+| 🏢 **e+** | MVP of a partnership, referral and sales-material platform for the real estate market, with web and mobile apps sharing one design system. | NestJS, Prisma, PostgreSQL, better-auth, React 19, Expo, Tailwind v4, Turborepo, Unleash |
+
+> Most of these repositories are private. Happy to walk you through them in a call.
 
 ## 🔧 Tech Stack
 
