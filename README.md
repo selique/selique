@@ -9,7 +9,7 @@
 
 ### FullStack JavaScript/TypeScript Developer, Specialized in Frontend, Design Systems, and Serverless
 
-- 🏡 **Tech Lead & Senior Front-end at [Cali.li](https://www.linkedin.com/company/cali-li)**  
+- 🏡 **Senior Full-Stack Developer & Tech Lead**  
   - Book a meeting with me: [https://cal.com/selique/reuniao](https://cal.com/selique/reuniao)
 - 🏗 **Founder of [Selique.Tech](https://www.linkedin.com/company/selique-tech)**
 - 🌱 **Currently Learning:** Universal Design Systems, Micro-Front-Ends, TRPC, GRPC, GoLang, React Server-Side Components
